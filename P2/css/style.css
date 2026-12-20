@@ -1,0 +1,128 @@
+/* Bài P2: thêm tạm quy tắc ở đây để kiểm số phần tử khớp, xóa trước khi nộp. */
+
+/* =========================
+   1. Cai dat chung
+========================= */
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    padding: 20px;
+    font-family: Arial, sans-serif;
+    background-color: #f4f4f4;
+    color: #333;
+    line-height: 1.6;
+}
+
+/* =========================
+   2. Header
+========================= */
+header {
+    text-align: center;
+    padding: 20px;
+    background-color: #ffffff;
+    border-radius: 8px;
+    margin-bottom: 20px;
+}
+
+h1 {
+    color: #333;
+}
+
+/* =========================
+   3. Navigation
+========================= */
+nav {
+    background-color: #333;
+    padding: 12px;
+    margin-bottom: 20px;
+    border-radius: 6px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin-right: 20px;
+}
+
+nav a:hover {
+    color: #ffd700;
+}
+
+/* =========================
+   4. Main content
+========================= */
+main {
+    display: flex;
+    gap: 20px;
+    align-items: flex-start;
+}
+
+section {
+    flex: 3;
+}
+
+article {
+    background-color: white;
+    padding: 16px;
+    margin-bottom: 20px;
+    border-radius: 8px;
+    border: 1px solid #ddd;
+}
+
+article h2 {
+    margin-top: 0;
+    color: #222;
+}
+
+article h3 {
+    color: #444;
+}
+
+/* =========================
+   5. Product tags
+========================= */
+.tag {
+    display: inline-block;
+    padding: 4px 10px;
+    margin: 3px;
+    border-radius: 4px;
+    font-size: 13px;
+    background-color: #e5e7eb;
+    color: #333;
+}
+
+/* Chi lam noi bat tag trong article */
+article .tag {
+    background-color: #ffff00;
+    color: #333;
+}
+
+/* =========================
+   6. Sidebar
+========================= */
+aside {
+    flex: 1;
+    background-color: white;
+    padding: 16px;
+    border-radius: 8px;
+    border: 1px solid #ddd;
+}
+
+ul {
+    padding-left: 20px;
+}
+
+/* =========================
+   7. Footer
+========================= */
+footer {
+    margin-top: 20px;
+    padding: 20px;
+    text-align: center;
+    background-color: #333;
+    color: white;
+    border-radius: 8px;
+}
